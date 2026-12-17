@@ -958,7 +958,7 @@
 0x002b1fcb a mage
 
 ; 0x002b1fd6 ﾜｯ怪獣が、
-0x002b1fd6 a monster,
+0x002b1fd6 a monster
 
 ; 0x002b1fe1 落ちてくるとは思わなかったよ。
 0x002b1fe1 I didn’t expect would fall.
@@ -1108,7 +1108,7 @@
 0x002b2466 but they got away.
 
 ; 0x002b2483 のよ。
-0x002b2483 -
+0x002b2483 ...
 
 ; 0x002b248b ﾖ･そうか…。
 0x002b248b I see...
@@ -1162,10 +1162,10 @@
 0x002b25f9 like him run wild.
 
 ; 0x002b2617 ｦ俺も、もう少ししたら村に
-0x002b2617 I should head back to the village
+0x002b2617 I should head back or
 
 ; 0x002b2631 戻らないと、村の仲間が心配するからな。
-0x002b2631 or my villagers will start worrying.
+0x002b2631 my villagers will start worrying.
 
 ; 0x002b265d どこからか男の叫び声が、
 0x002b265d A man’s shout came from 
@@ -1188,8 +1188,8 @@
 ; 0x002b26d9 $P空耳だった…かな？
 0x002b26d9 Maybe I was just hearing things?
 
-; 0x002b26ef ﾖ･$Qおーい。
-0x002b26ef Hey.
+; 0x002b26f3 おーい。
+0x002b26f3 Hey.
 
 ; 0x002b26fd 上だよ、
 0x002b26fd Up here,
@@ -1709,10 +1709,10 @@
 0x0030166b Bounty hunter.
 
 ; 0x00301678 賞金首のマテリアルを
-0x00301678 The bounty Material
+0x00301678 I’m looking for a
 
 ; 0x0030168d 追っているの。
-0x0030168d I'm chasing it.
+0x0030168d bounty on Material.
 
 ; 0x0030169c 俺はナモ。
 0x0030169c I'm Namo.
@@ -1721,22 +1721,22 @@
 0x003016a7 I live in this village.
 
 ; 0x003016c4 最近、マリオネット強盗団が、
-0x003016c4 Recently, marionette robbers
+0x003016c4 Recently the Marionette Gang
 
 ; 0x003016e1 この辺りに現れて、村の人たちが被害にあっているんだ。
-0x003016e1 They've appeared around here, and the villagers have been hurt.
+0x003016e1 has been harming the villagers. I might not look like much,
 
 ; 0x00301716 こう見えても俺は、村一番の力
-0x00301716 I may not look it, but I’m the village’s most powerful
+0x00301716 but I'm the strongest fighter
 
 ; 0x00301733 自慢さ。
-0x00301733 I'm proud.
+0x00301733 in the village.
 
 ; 0x0030173c それで、やつらを退治して
-0x0030173c So get rid of them
+0x0030173c So I'm determined to 
 
 ; 0x00301755 やろうと意気込んで
-0x00301755 He's determined to do it.
+0x00301755 get rid of them.
 
 ; 0x00301768 来たんだけど、ふいをつかれて
 0x00301768 I'm here, but I've been wiped out.
@@ -1950,7 +1950,7 @@
 0x00301e37 My precious ring was stolen 
 
 ; 0x00301e52 大事な指輪を盗まれたの。
-0x00301e52 by the Marionette gang.
+0x00301e52 by the Marionette Gang.
 
 ; 0x00301e6b あれは、主人との大切な
 0x00301e6b That was the engagement
@@ -2046,7 +2046,7 @@
 0x00302174 But still,
 
 ; 0x00302185 マリオネット強盗団め、
-0x00302185 those Marionette Robbers,
+0x00302185 that Marionette Gang,
 
 ; 0x0030219c やっぱり俺一人の力では、
 0x0030219c I can't do anything about
@@ -6295,7 +6295,7 @@
 0x0065225f into that area.
 
 ; 0x00652274 どうしても通してもらえないようなので…。
-0x00652274 But I cannot get through there because of them.
+0x00652274 But I cannot get through them.
 
 ; 0x0065229d 何かいい方法はないでしょうか？
 0x0065229d Do you have any suggestions?
@@ -6461,7 +6461,7 @@
 
 
 ; 0x00652874 あんたら、怪獣とつるんでる
-0x00652874 You’re the ones hanging out with 
+0x00652874 You’re hanging out with 
 
 ; 0x0065288f 奴だな！？
 0x0065288f monsters!?
@@ -6549,19 +6549,19 @@
 0x00652b42 Hey! You.
 
 ; 0x00652b71 やぁ、今日はよく会うね。
-0x00652b71 Hey, we meet a lot today.
+0x00652b71 I keep running into you.
 
 ; 0x00652b8f ま、また来たのかい？
 0x00652b8f Y-You're back?
 
 ; 0x00652ba7 また来たガウ。
-0x00652ba7 Another gaw.
+0x00652ba7 Back again gaw!
 
 ; 0x00652bb6 サイクモノ欲しいガウ。
-0x00652bb6 I want a saiku.
+0x00652bb6 Want artifact, gaw!
 
 ; 0x00652bd7 何言ってんのよ。
-0x00652bd7 What are you saying?
+0x00652bd7 What?
 
 ; 0x00652be8 こっちから会いに来てるんだからあたりまえでしょ。
 0x00652be8 I'm the one who came to see you, so it's obvious.
@@ -6573,40 +6573,40 @@
 0x00652c2c You don't have it?
 
 ; 0x00652c39 とびきりきれいなやつ。
-0x00652c39 She's so beautiful.
+0x00652c39 A super pretty one.
 
 ; 0x00652c50 あったらゆずってよ。
-0x00652c50 If you do, give it to me.
+0x00652c50 Hand it over if so.
 
 ; 0x00652c6a 細工物かい？
-0x00652c6a Is it a trick?
+0x00652c6a Artifact?
 
 ; 0x00652c77 何にするんだい？
-0x00652c77 What do you want?
+0x00652c77 What for?
 
 ; 0x00652c8e そうですね。
 0x00652c8e That's true.
 
 ; 0x00652c9b というより、僕の方から会いに
-0x00652c9b Or rather, I came to see you.
+0x00652c9b Or rather, I came here
 
 ; 0x00652cb8 来てるのですから…。
-0x00652cb8 Because I'm here...
+0x00652cb8 to see you.
 
 ; 0x00652ccf それより、何か細工物は手元にありませんか？
-0x00652ccf By the way, do you have anything on hand?
+0x00652ccf Do you have any dwarven crafts on you?
 
 ; 0x00652cfa あったら、ゆずっていただきたいのですが。
 0x00652cfa If so, I'd like you to give it to me.
 
 ; 0x00652d28 細工物かい？
-0x00652d28 Is it a trick?
+0x00652d28 Artifact?
 
 ; 0x00652d35 何にするんだい？
-0x00652d35 What do you want?
+0x00652d35 What for?
 
 ; 0x00652d50 人民解放軍のやつらが、
-0x00652d50 Rebel Army.
+0x00652d50 The Rebel Army.
 
 ; 0x00652d67 道をふさいでいて通してくれないのよ。
 0x00652d67 They're blocking the way and won't let us pass.
@@ -6624,61 +6624,61 @@
 0x00652de1 I wanted to take it.
 
 ; 0x00652dfa 人民解放軍の方たちに、
-0x00652dfa Rebel Army,
+0x00652dfa The Rebel Army is
 
 ; 0x00652e11 道をふさがれてしまいまして。
-0x00652e11 We've been blocked.
+0x00652e11 blocking us.
 
 ; 0x00652e30 でも、そこの頭目が細工物を
-0x00652e30 But that head of yours is a work of art.
+0x00652e30 But the head of the army
 
 ; 0x00652e4b 欲しがってるらしいので、
-0x00652e4b She seems to want it,
+0x00652e4b want some of these.
 
 ; 0x00652e64 こういうのはいやなのですが、
-0x00652e64 I don't like this, but...
+0x00652e64 I hate to ask, but I
 
 ; 0x00652e81 ごきげんとりです。
-0x00652e81 It's a good day.
+0x00652e81 would appreciate it.
 
 ; 0x00652e9c 細工物かい？
-0x00652e9c Is it a trick?
+0x00652e9c Artifact?
 
 ; 0x00652ea9 何にするんだい？
-0x00652ea9 What do you want?
+0x00652ea9 What for?
 
 ; 0x00652ebd ヨソのヤツにやるガウ。
-0x00652ebd I'll give it to .
+0x00652ebd I’m giving it to someone else.
 
 ; 0x00652ed4 どうしても必要なんだガウ。
-0x00652ed4 I need it, gaw.
+0x00652ed4 I really need it, gaw.
 
 ; 0x00652ef4 そうかー。
 0x00652ef4 I see.
 
 ; 0x00652eff 仕方ないなぁ。
-0x00652eff Guess I have no choice.
+0x00652eff Can’t be helped.
 
 ; 0x00652f0e ブラッキィの知り合いだしね。
-0x00652f0e I know Blacky, after all.
+0x00652f0e A friend of Blacky is a friend of mine!
 
 ; 0x00652f2d じゃあ、ちょうど今
-0x00652f2d Well, just now.
+0x00652f2d I happen to have 
 
 ; 0x00652f40 持ってるのがあるから、
-0x00652f40 I have one,
+0x00652f40 this with me, so 
 
 ; 0x00652f57 これを持っていきなよ。
-0x00652f57 Take this.
+0x00652f57 you can have it.
 
 ; 0x00652f78 ホント！？　ホントに！？
 0x00652f78 Really? Really?!
 
-; 0x00652f91 タダで？
+; 0x00652f91 タダで？f
 0x00652f91 Free?
 
 ; 0x00652f9a ありがと！！
-0x00652f9a Thanks!!
+0x00652f9a Thank yous!!
 
 ; 0x00652fad ホントですか？
 0x00652fad Really?
@@ -13194,7 +13194,7 @@
 0x00b2196c You couldn't, could you?
 
 ; 0x00b21983 $	君の装備は、この世界で
-0x00b21983 $ your equipment in this world
+0x00b21983 your equipment in this world
 
 ; 0x00b2199c 通用しないということさ。
 0x00b2199c It won't work.
