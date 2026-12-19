@@ -7,8 +7,8 @@
  - **Only partially tested, there may be crashes!**
 
 > [!NOTE]
-> Many lines were shortened to fit the available space.
-> A [new complete patch providing more space was released by Pat227-spc](https://github.com/Pat227-spc/stafy-patches/releases/), this one won't be updated anymore.
+> Many lines were shortened to fit the available space.  
+> A [new complete patch with expanded dialogue has been released by Pat227-spc](https://github.com/Pat227-spc/stafy-patches/releases/), this one won't be updated anymore.
 
 
 ## Preview  👀

@@ -19,7 +19,7 @@
 2. Visit [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), or use an offline xdelta patcher.
 3. Obtain a disc dump matching [these hashes](http://redump.org/disc/9757/). Select `Namco Anthology 2 (Japan).bin` as the ROM file.
 4. Download the [latest xdelta patch in this folder](https://raw.githubusercontent.com/eadmaster/ezrominject/refs/heads/main/examples/Valkyrie%20No%20Bouken%202%20PS1/Namco%20Anthology%202%20(Japan)%20(patched).bin.xdelta), and use it as the Patch file
-  - You can also try the [new experimental patch that no longer requires a patched BIOS](https://github.com/eadmaster/ezrominject/releases/tag/valkyrie-no-bouken-ps1-0.9.1b).
+   - You can also try the [new experimental patch that no longer requires a patched BIOS](https://github.com/eadmaster/ezrominject/releases/tag/valkyrie-no-bouken-ps1-0.9.1b).
 5. Click "Apply patch" and save in the same folder without changing the filename: `Namco Anthology 2 (Japan) (patched).bin`
 6. Download and use the [cue sheet in this folder](https://raw.githubusercontent.com/eadmaster/ezrominject/refs/heads/main/examples/Valkyrie%20No%20Bouken%202%20PS1/Namco%20Anthology%202%20(English).cue) to play the game (Right-click->Save link as...).
 
