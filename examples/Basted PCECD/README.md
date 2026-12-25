@@ -1,5 +1,3 @@
 This is an example with mostly placeholder text.
 
-Feel free to fork the repository and send me a PR with a proper translation.
-
-If you want to work indipendently, just add a line of credits linking this repository when releasing the patch.
+If you want to work on a proper translation independently, just add a line of credits linking to this repository when releasing the patch.
